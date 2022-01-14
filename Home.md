@@ -6,3 +6,6 @@ Welcome to the pvp-with-everyone wiki!
 ## テンプレートの使い方
 * [[エンダーチェストメニューのアイコン作成]]  
 * [[特技アイテムの作成]]
+
+## ライブラリ
+[[commonライブラリ]]
