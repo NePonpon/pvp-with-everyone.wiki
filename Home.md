@@ -8,4 +8,6 @@ Welcome to the pvp-with-everyone wiki!
 * [[特技アイテムの作成]]
 
 ## ライブラリ
-[[commonライブラリ]]
+* [[commonライブラリ]]  
+* [Ai-Akaishi/OhMyDat - README](https://github.com/Ai-Akaishi/OhMyDat#readme)  
+* [ChenCMD/MCCMD-ArrayUtility - README](https://github.com/ChenCMD/MCCMD-ArrayUtility#readme)
